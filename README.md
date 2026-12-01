@@ -22,3 +22,7 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+## OpenWorks portfolio
+
+This project serves the Fendi Frost OpenWorks portfolio page at `/`. Page code is in `src/portfolio/`. The five film files and their posters are hosted in the public Hugging Face dataset repo `Fendifrost/openworks-portfolio-media` (see `MEDIA_BASE` in `src/portfolio/data/videos.ts`), not in this repo.
